@@ -38,5 +38,9 @@
   {
     "url": "https://github.com/sanvidhi-git/tower_site_execution",
     "branch": "main"
+  },
+  {
+    "url": "https://github.com/sanvidhi-git/infra-core-expense-frappe-app",
+    "branch": "main"
   }
 ]
