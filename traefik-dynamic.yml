@@ -17,6 +17,7 @@ http:
           - main: "audiocraft.sanvidhierp.in"
           - main: "triz.sanvidhierp.in"
           - main: "crystal.sanvidhierp.in"
+          - main: "erp.sparshelectronics.com"
 
     # HTTP router — redirects to HTTPS
     erpnext-http:
