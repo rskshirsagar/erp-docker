@@ -8,11 +8,19 @@
     "branch": "version-16"
   },
   {
-    "url": "https://github.com/sanvidhi-git/vsgil_sugar",
-    "branch": "main"
+    "url": "https://github.com/resilient-tech/india-compliance",
+    "branch": "version-16"
   },
   {
     "url": "https://github.com/sanvidhi-git/ess_mobile",
+    "branch": "main"
+  },
+  {
+    "url": "https://github.com/shridarpatil/frappe_whatsapp",
+    "branch": "master"
+  },
+  {
+    "url": "https://github.com/sanvidhi-git/entraco-crm",
     "branch": "main"
   }
 ]
