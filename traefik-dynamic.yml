@@ -21,7 +21,7 @@ http:
 
     # HTTP router — redirects to HTTPS
     erpnext-http:
-      rule: "HostRegexp(`[a-z0-9-]+\\.sanvidhierp\\.in`)"
+      rule: "HostRegexp(`[a-z0-9-]+\\.sanvidhierp\\.in`) || Host(`erp.sparshelectronics.com`)"
       entryPoints:
         - web
       middlewares:
